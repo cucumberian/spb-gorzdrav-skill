@@ -17,7 +17,7 @@
 (Claude Code, DeepSeek Harness и т.п.):
 
 ```bash
-git clone https://github.com/cucumberian/gorzdrav-spb-skill.git ~/.agents/skills/spb-gorzdrav
+git clone https://github.com/cucumberian/spb-gorzdrav-skill.git ~/.agents/skills/spb-gorzdrav
 ```
 
 Зависимости: **только `curl`** (Linux/macOS; в Windows — `curl.exe`, помните,
